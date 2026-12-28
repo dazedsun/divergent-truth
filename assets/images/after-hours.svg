@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <title>After hours</title>
+  <desc>A single red office window catches the eye among dark rows of windows at dusk.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0.35" y2="1">
+      <stop stop-color="#29282a"/><stop offset="1" stop-color="#d3cdc1"/>
+    </linearGradient>
+    <linearGradient id="glass" x2="0" y2="1">
+      <stop stop-color="#abaa9f"/><stop offset="0.14" stop-color="#474747"/>
+      <stop offset="0.6" stop-color="#282729"/><stop offset="1" stop-color="#393838"/>
+    </linearGradient>
+    <linearGradient id="fall" x2="0" y2="1">
+      <stop stop-color="#060607" stop-opacity="0"/><stop offset="1" stop-color="#060607" stop-opacity=".85"/>
+    </linearGradient>
+    <pattern id="grid" width="72" height="56" patternUnits="userSpaceOnUse">
+      <path fill="#101012" d="M0 0h72v56H0z"/>
+      <path fill="url(#glass)" d="M3 4h65v38H3z"/>
+      <path stroke="#121214" stroke-width="2" d="M25 4v38M47 4v38"/>
+      <path stroke="#74706a" d="M0 1h72M0 46h72"/>
+    </pattern>
+    <pattern id="blinds" width="8" height="4" patternUnits="userSpaceOnUse">
+      <path stroke="#181819" d="M0 1h8"/>
+    </pattern>
+    <g id="lit">
+      <path fill="currentColor" d="M3 4h65v38H3z"/>
+      <path fill="url(#blinds)" opacity=".6" d="M3 4h65v22H3z"/>
+      <path stroke="#171617" stroke-width="2" d="M25 4v38M47 4v38"/>
+    </g>
+    <g id="office">
+      <path fill="#111113" d="M0 -9h648v700H0z"/>
+      <path fill="url(#grid)" d="M0 0h648v680H0z"/>
+      <g color="#bbb5a8" opacity=".8">
+        <use href="#lit" x="72" y="56"/><use href="#lit" x="144" y="56"/>
+        <use href="#lit" x="504" y="168"/><use href="#lit" x="288" y="280"/>
+        <use href="#lit" x="72" y="336"/><use href="#lit" x="432" y="448"/>
+      </g>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h960v540H0z"/>
+  <circle fill="#e1dacc" cx="239" cy="168" r="87"/>
+  <g opacity=".55" fill="#222123">
+    <path d="M0 250h90v54h42v-38h26v-8h65v8h24v114h18v-64h93v224H0z"/>
+    <path stroke="#232324" stroke-width="2" d="M172 260v-55m10 55v-28"/>
+  </g>
+  <g transform="matrix(.64 .33 0 1 551 22)"><use href="#office"/><path fill="#090909" opacity=".67" d="M0 -8h648v610H0z"/></g>
+  <g transform="matrix(.75 -.26 0 1 65 190)">
+    <use href="#office"/>
+    <path fill="#121213" d="M3 116h209v38H3zM291 4h137v38H291zM507 228h137v38H507z"/>
+    <use href="#lit" x="432" y="168" color="#ff5146"/>
+    <path fill="#150e0f" d="M461 202h12v8h-12zM454 207h28v3h-28z"/>
+    <path fill="url(#fall)" d="M0 222h648v440H0z"/>
+  </g>
+  <path fill="#101011" d="M0 305l65-124v359H0zM669 540v-72l291-89v161z"/>
+  <path fill="#0b0b0c" d="M0 540V401l304 139z"/>
+</svg>

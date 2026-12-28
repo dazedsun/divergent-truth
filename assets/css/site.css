@@ -1,0 +1,181 @@
+@font-face {
+  font-family: Inter;
+  src: url("../fonts/inter.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: "IBM Plex Mono";
+  src: url("../fonts/plex.woff2") format("woff2");
+  font-weight: 500;
+  font-display: swap;
+}
+:root {
+  color-scheme: dark;
+  --bg: #0b0b0c;
+  --surface: #131315;
+  --text: #e8e6e3;
+  --ink: #c4c2bf;
+  --muted: #a7a7a7;
+  --red: #df6969;
+  --line: #343437;
+  --gap: clamp(24px, 5vw, 80px);
+  --vertical: clamp(64px, 7vw, 112px);
+  font: 100%/1.65 Inter, "Helvetica Neue", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  -webkit-text-size-adjust: 100%;
+}
+* {box-sizing: border-box}
+body,h1,h2,h3,p,ol {margin: 0}
+a {color: var(--text); text-underline-offset: .24em; text-decoration-color: var(--red)}
+a:hover {color: var(--red)}
+a:focus-visible {outline: 3px solid #ff9898; outline-offset: 5px}
+::selection {background: #903737; color: white}
+img {display: block; height: auto; max-width: 100%}
+h1,h2,h3 {line-height: 1.1; letter-spacing: -.045em; font-weight: 620; text-wrap: balance}
+p,li {text-wrap: pretty; color: var(--ink); overflow-wrap: anywhere}
+p+p {margin-top: 16px}
+.wrap {width: min(1280px, 100% - var(--gap) * 2); margin: auto}
+.sr,.skip:not(:focus) {position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%)}
+.skip:focus {position: fixed; top: 16px; left: 16px; padding: 8px; background: var(--surface); z-index: 3}
+main:focus {outline: none}
+header {border-bottom: 1px solid var(--line)}
+.bar,.bar nav,.yt,.button,.textlink,.end,.end a,.social,.actions,.resources {
+  display: flex; align-items: center;
+}
+.bar,.end {justify-content: space-between}
+.bar {min-height: 88px}
+.brand {display: inline-block; vertical-align: middle; margin-left: -6px}
+.bar nav {gap: clamp(16px,3vw,48px)}
+nav a,.yt,.button,.textlink,.end a {text-decoration: none; font-size: .9rem; font-weight: 520}
+.bar nav a,.social,.end a {padding-block: 10px}
+.bar nav a {position: relative}
+.bar nav [aria-current]::after {
+  content: ""; position: absolute; bottom: 4px; left: 0; width: 24px; height: 2px; background: var(--red);
+}
+.yt,.button {justify-content: center; gap: 12px; border: 1px solid #646465; padding: 0 16px; min-height: 44px}
+.external {transform: rotate(-45deg)}
+.yt .external,.social svg {width: 15px}
+.yt:hover,.secondary:hover {border-color: var(--red)}
+.label {
+  font: 500 .78rem/1.5 "IBM Plex Mono", Menlo, monospace;
+  text-transform: uppercase; letter-spacing: .12em; color: var(--muted);
+  display: flex; gap: 16px; align-items: center;
+}
+.label::before {content: ""; flex: none; width: 24px; height: 2px; background: var(--red)}
+.hero {
+  position: relative; isolation: isolate; overflow: hidden; text-align: center;
+  background: #0a0909; border-bottom: 1px solid var(--line);
+  padding: clamp(280px, 23vw, 396px) 24px clamp(112px, 10.5vw, 192px);
+}
+.hero h1 img {
+  position: absolute; top: 36%; left: 50%; transform: translate(-50%,-49%);
+  width: 100%; max-width: 2400px; z-index: -2;
+}
+.hero::before {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  background: linear-gradient(transparent 40%,rgb(5 5 6 / .62) 65%,rgb(5 5 6 / .18));
+}
+.frame {
+  position: absolute; inset: 32px var(--gap); width: calc(100% - var(--gap) * 2);
+  height: calc(100% - 64px); overflow: visible; pointer-events: none; color: #e8e6e3a8;
+}
+.motto {position: absolute; top: 20%; left: 0; right: 0; justify-content: center; color: #ded8cf; text-shadow: 0 1px 5px black}
+.motto::after {content: ""; width: 24px; height: 1px; background: var(--red)}
+.motto::before {height: 1px}
+.intro p {font-size: clamp(1.125rem,1.56vw,1.625rem); line-height: 1.45; color: #ece9e6; text-shadow: 0 1px 8px black; letter-spacing: -.02em}
+.actions {justify-content: center; gap: 16px; margin-top: 32px}
+.button {
+  display: inline-flex; gap: 20px; padding-inline: 24px; min-height: 52px;
+  background: var(--text); color: var(--bg); border-color: var(--text); font-weight: 620;
+}
+.button:hover {color: #111; background: #fff; border-color: white}
+.secondary,.secondary:hover {background: #0a0a0bd9; color: var(--text); border-color: #8b8b8b}
+.secondary:hover {color: #ff9898; border-color: currentColor}
+.feature {padding-top: clamp(48px,5vw,80px)}
+.rule {color: var(--text)}
+.rule::after {content: ""; flex: 1; height: 1px; background: var(--line)}
+.film,.split,.chapter {display: grid; align-items: start; gap: var(--gap); padding-block: var(--vertical); border-top: 1px solid var(--line)}
+.film {grid-template-columns: 1.15fr 1fr; align-items: center}
+.feature .film {padding-top: 40px; border: 0}
+.film img {width: 100%; aspect-ratio: 16/9; object-fit: cover; background: var(--surface)}
+.film h2,.split h2:not(.label),.statement {font-size: clamp(1.875rem,3vw,2.875rem); margin: 16px 0 24px}
+.film h2 {max-width: 23ch}
+.status {color: var(--red); display: block; letter-spacing: .1em}
+.status::before {display: none}
+.topics {font-size: .9rem; color: var(--muted); margin: 24px 0}
+.film h3 {margin-top: 24px}
+.film ol {padding: 16px}
+.split,.chapter {grid-template-columns: 1fr 2.2fr}
+.statement {margin-top: 0; color: var(--text); line-height: 1.18; letter-spacing: -.045em; text-wrap: balance}
+.split h2:not(.label) {margin-top: 0}
+.split p:not(.label,.statement),.chapter p {font-size: clamp(1rem,1.3vw,1.125rem); max-width: 68ch}
+.textlink {display: inline-flex; padding-block: 10px; gap: 12px; margin: 16px 24px 0 0}
+.textlink svg {color: var(--red)}
+.lead {padding: var(--vertical) 0}
+.lead h1 {margin: 24px 0 0; font-size: clamp(2.25rem,7.3vw,6.5rem); letter-spacing: -.06em; line-height: 1.04; overflow-wrap: anywhere}
+.lead h1+p {margin-top: 32px; font-size: clamp(1.2rem,2vw,1.625rem); line-height: 1.5; max-width: 55ch; letter-spacing: -.025em}
+.resources {flex-wrap: wrap; margin-top: 24px; gap: 0 8px}
+.chapter {padding-block: clamp(40px,5vw,72px)}
+.chapter h2 {font-size: clamp(1.5rem,2.1vw,2rem); line-height: 1.18}
+.inner {padding-bottom: 32px}
+.missing .button {margin: 32px 16px 0 0}
+footer {background: var(--surface); border-top: 1px solid var(--line)}
+.footgrid {display: grid; grid-template-columns: 2fr 1.3fr 1.4fr .8fr; gap: 24px; padding: 64px 0}
+.footgrid nav {display: flex; align-items: start; flex-direction: column}
+.footgrid nav a {padding-block: 8px}
+.footgrid p,.end small {font-size: .875rem; color: var(--muted)}
+.social,.end a {gap: 8px}
+.social svg {color: var(--muted)}
+.end {padding-block: 16px; border-top: 1px solid var(--line)}
+.end svg {transform: rotate(-90deg)}
+@media (max-width: 1050px) {
+  .hero h1 img {width: 124%}
+  .film {grid-template-columns: 1fr 1fr; align-items: start}
+  .footgrid {grid-template-columns: 1.4fr 1fr 1.2fr .8fr}
+}
+@media (max-width: 820px) {
+  .film,.chapter,.split {grid-template-columns: 1fr; gap: 24px}
+  .footgrid {grid-template-columns: 1fr 1fr; gap: 32px}
+  .bar {display: grid; grid-template-columns: 1fr auto; padding-top: 4px}
+  .bar nav {order: 3; grid-column: 1/-1; justify-content: space-between; gap: 8px; padding-bottom: 8px}
+  .brand {justify-self: start}
+  .brand img {width: 56px}
+  .yt {font-size: .84rem; padding-inline: 12px}
+  .hero h1 img {width: 142%}
+}
+@media (max-width: 700px) {
+  .hero {padding: 232px 24px 80px}
+  .hero h1 img {width: 174%; top: 32%}
+  .hero::before {background: linear-gradient(#0a0909 0%,transparent 23% 38%,#0a0909cc 62%,#0a0909 90%)}
+  .motto {font-size: .68rem; gap: 8px; top: 15%; background: #0a0909a6; padding: 4px 0}
+  .frame {inset-block: 24px; height: calc(100% - 48px)}
+  .intro p {max-width: 410px; margin: auto; text-wrap: balance}
+  .wide {display: none}
+  .actions {flex-direction: column; gap: 12px}
+  .button {min-width: min(100%,240px); font-size: .875rem; padding: 12px 16px}
+  .bar nav a {font-size: clamp(.74rem,2.9vw,.9rem); letter-spacing: -.025em}
+  .feature .film {padding-top: 24px}
+  .resources {display: grid}
+  .resources a {margin-top: 0}
+}
+@media (max-width: 510px) {
+  :root {--gap: 20px}
+  .footgrid {grid-template-columns: 1fr 1fr; gap: 24px 12px; padding: 32px 0}
+  .footgrid>div {grid-column: 1/-1}
+  .footgrid nav:last-child {grid-column: 1/-1; flex-direction: row; justify-content: space-between}
+  .footgrid nav a,.end a,.end small {font-size: .8125rem}
+  .social {gap: 4px}
+  .hero {padding-inline: 16px}
+  .intro p {font-size: 1.0625rem}
+}
+@media (max-width: 375px) {
+  .bar nav {display: grid; grid-template-columns: auto auto; gap: 0 12px}
+  .bar nav a {font-size: .875rem}
+  .footgrid nav:last-child {flex-wrap: wrap}
+  .end {flex-wrap: wrap}
+}
+@media (prefers-reduced-motion: reduce) {
+  *,*::before,*::after {scroll-behavior: auto; animation: none; transition: none}
+}
