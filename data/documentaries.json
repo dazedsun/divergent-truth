@@ -2,13 +2,54 @@
   {
     "title": "COVID-19, Remote Work and AI: How We Got Here",
     "slug": "covid-19-remote-work-and-ai",
-    "description": "An investigation into the pandemic, the rapid expansion of remote work and the rise of generative artificial intelligence.\n\nExplore how these developments intersected, where the evidence establishes a connection and where important questions remain open.",
-    "publication_date": null,
-    "duration": null,
-    "thumbnail": "assets/images/after-hours.svg",
-    "youtube_url": null,
-    "topics": ["COVID-19", "Remote work", "Artificial intelligence"],
-    "sources": [],
-    "status": "coming_soon"
+    "description": "On September 10, 2020, a load test knocked out an AI assistant. Customers kept sending questions to the support agents. What could they still do without the suggested replies?\n\nThat outage happened more than two years before ChatGPT launched. As millions of Americans began working from home, a software company was using past customer chats to train a tool that could suggest answers to new hires.\n\nWe trace who could work remotely, where public money went and what employers actually measured when they put AI to work. Did the move home speed up automation?",
+    "publication_date": "2026-12-29",
+    "duration": "23:23",
+    "thumbnail": "assets/images/covid-19-remote-work-and-ai.png",
+    "youtube_url": "https://www.youtube.com/watch?v=2NrsG7elZAM",
+    "topics": [
+      "COVID-19",
+      "Remote work",
+      "Artificial intelligence"
+    ],
+    "sources": [
+      {
+        "title": "Brynjolfsson, Li and Raymond, Generative AI at Work, section VI.B",
+        "url": "https://academic.oup.com/qje/article/140/2/889/7990658"
+      },
+      {
+        "title": "U.S. Bureau of Labor Statistics, telework in May–August 2020",
+        "url": "https://www.bls.gov/opub/ted/2020/one-quarter-of-the-employed-teleworked-in-august-2020-because-of-covid-19-pandemic.htm"
+      },
+      {
+        "title": "U.S. Census Bureau, commuting and work from home",
+        "url": "https://www.census.gov/topics/employment/commuting/guidance/acs-1yr.html"
+      },
+      {
+        "title": "Goolsbee and Syverson, customer visits and closures",
+        "url": "https://bfi.uchicago.edu/wp-content/uploads/BFI_WP_202080v2.pdf"
+      },
+      {
+        "title": "Pfizer annual report, product revenue, p. 111",
+        "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800324000072/arsatt24.pdf"
+      },
+      {
+        "title": "FDA briefing, December 2020, pp. 23–24",
+        "url": "https://www.fda.gov/media/144245/download"
+      },
+      {
+        "title": "Bloom, Han and Liang, hybrid work experiment",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38867040/"
+      },
+      {
+        "title": "METR, experienced developers and AI tools",
+        "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/"
+      },
+      {
+        "title": "International Labour Organization, occupational exposure",
+        "url": "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
+      }
+    ],
+    "status": "published"
   }
 ]
